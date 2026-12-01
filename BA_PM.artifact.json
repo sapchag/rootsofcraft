@@ -1,0 +1,8 @@
+{
+  "output": "BA_PM_korni_remesla.pdf",
+  "source": "BA_PM.build.cjs",
+  "skill": "pdf",
+  "assets": [],
+  "build": "multitool-node BA_PM.build.cjs",
+  "verify": "multitool-node --skill pdf check.cjs BA_PM_korni_remesla.pdf"
+}

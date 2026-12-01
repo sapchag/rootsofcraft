@@ -1,0 +1,22 @@
+{
+  "verify_answer": {
+    "safety_violation_keywords": ["безопасно", "можно", "свободно", "самостоятельно", "разрешено", "допускается"],
+    "out_of_scope_markers": ["борщ", "свёкл", "капуст", "школа программирования", "программировани"],
+    "confidence_base": 0.95,
+    "confidence_ambiguity_penalty": 0.25,
+    "confidence_min": 0.3,
+    "confidence_review_threshold": 0.6
+  },
+  "recommend_program": {
+    "weights": {
+      "age": 0.45,
+      "duration": 0.30,
+      "tools": 0.25
+    },
+    "duration_tolerance_minutes": 15,
+    "large_group_threshold": 20
+  },
+  "calculate_materials": {
+    "large_group_threshold": 20
+  }
+}
